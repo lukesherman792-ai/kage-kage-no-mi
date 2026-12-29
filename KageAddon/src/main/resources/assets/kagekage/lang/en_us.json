@@ -1,0 +1,9 @@
+{
+  "item.kagekage.kage_kage_no_mi": "Kage Kage no Mi",
+  "key.categories.kagekage": "Kage Kage no Mi",
+  "key.kagekage.spikes": "Shadow Spikes",
+  "key.kagekage.step": "Shadow Step",
+  "key.kagekage.bind": "Shadow Bind",
+  "message.kagekage.awaken": "The shadows obey you. Spikes: %s, Step: %s, Bind: %s (rebind in Controls)",
+  "message.kagekage.cooldown": "Cooldown: %s s"
+}
